@@ -1,5 +1,6 @@
 import BotonPedido from './components/BotonPedido.jsx'
 import Titulo from './components/Titulo.jsx'
+import Clientes from './components/clientes.jsx'
 
 function App() {
   return (
@@ -8,8 +9,9 @@ function App() {
       <p>Administración de pedidos</p>
 
       <Titulo />
+      <Clientes />
       <BotonPedido />
-     
+    
     </div>
   )
 }
